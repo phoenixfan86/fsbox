@@ -25,9 +25,9 @@ export const gameSeo: Record<string, GameSeo> = {
   },
   ksp: {
     displayName: "Kerbal Space Program",
-    title: "Моди на KSP (Kerbal Space Program) безкоштовно | FSBox",
+    title: "Завантажити Kerbal Space Program mods безкоштовно | FSBox",
     description:
-      "Моди для Kerbal Space Program (KSP) безкоштовно: реалізм, нові деталі ракет, візуальні покращення. Описи українською мовою.",
+      "KSP mods безкоштовно: реалізм, нові деталі ракет, візуальні покращення. Описи українською мовою.",
     h1: "Моди на KSP: завантажити для Kerbal Space Program",
     keywords: ["ksp mods", "моди ksp", "kerbal space program mods"],
   },
@@ -43,8 +43,8 @@ export const gameSeo: Record<string, GameSeo> = {
     displayName: "Teardown",
     title: "Моди на Teardown безкоштовно: карти та зброя | FSBox",
     description:
-      "Моди на Teardown безкоштовно: нові карти з майстерні та потужна зброя для руйнувань. Файли з описом українською мовою.",
-    h1: "Моди на Teardown: завантажити безкоштовно",
+      "Teardown Mods безкоштовно: нові карти з майстерні та потужна зброя для руйнувань. Файли з описом українською мовою.",
+    h1: "Моди на Тердаун: завантажити безкоштовно",
     keywords: ["teardown mods", "моди на тердаун"],
   },
   terraria: {
