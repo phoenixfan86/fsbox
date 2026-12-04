@@ -164,6 +164,12 @@ code {
 	margin-left: 20px;
 }
 
+li img {
+	width: 50%;
+	margin: 0 auto;
+	padding: 10px 5px 20px;
+}
+
 .description a {
 	color: var(--primary-color-1);
 }
@@ -327,6 +333,10 @@ summary:focus {
 @media (max-width: 425px) {
 	.wrapper {
 		max-width: 400px;
+	}
+
+	li img {
+		width: 90%;
 	}
 
 	.postImg:hover {
