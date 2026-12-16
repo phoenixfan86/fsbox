@@ -11,6 +11,7 @@ import { VideoEmbed } from "@/components/VideoEmbed";
 import { VideoSchema } from "@/components/Schema/VideoSchema";
 import { ModSchema } from "@/components/Schema/ModSchema";
 import OptimizedImage from "@/components/OptimizedImages";
+import AdBanner from '@/components/AdBanner';
 
 type SlugParams = Promise<{ slug: string[] }>;
 
@@ -120,7 +121,7 @@ export default async function ModPage({ params }: { params: SlugParams }) {
           </li>
         </ul>
       </nav>
-
+      <AdBanner type="leaderboard" />
       <h1 className="text-3xl font-bold mb-2">{mod.title_ua} для {mod.game} {lastVersion}</h1>
       <p className="text-xs text-(--color-4) mb-4">Додано: {mod.date}</p>
       <div className="flex flex-wrap gap-2 mb-5">

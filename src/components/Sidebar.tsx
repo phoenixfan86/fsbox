@@ -9,6 +9,7 @@ import TopNav from "./TopNav";
 import Nav from "./Nav";
 import OptimizedImage from "@/components/OptimizedImages"
 import PopularTags from "@/components/PopularTags";
+import AdBanner from '@/components/AdBanner';
 
 type Props = {
   exclude?: string;
@@ -34,6 +35,9 @@ const Sidebar = ({ exclude }: Props) => {
         <h4>Моди для:</h4>
         <TopNav games={games} variant="logos" className="items-center flex-col py-5" />
         {/*<Nav games={games} variant="logos" position="sidebar" className="" />*/}
+      </div>
+      <div className="shadow">
+        <AdBanner type="skyscraper" />
       </div>
       <div className="shadow">
         <h4>Сервери для:</h4>

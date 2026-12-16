@@ -86,7 +86,7 @@ export default function RootLayout({
           src="https://analytics.ahrefs.com/analytics.js" data-key="vP4pGDp8OZm8gnXTfwI4XA"
           async />
         {/* ADS */}
-        <Script src="https://al5sm.com/tag.min.js" data-zone="12464014" strategy="afterInteractive" />
+
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${nunito.variable} ${oswald.variable} antialiased`}
