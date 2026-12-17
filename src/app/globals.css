@@ -280,6 +280,24 @@ li img {
 	max-width: 100%;
 }
 
+.native-ad {
+	margin: 2rem auto;
+	max-width: 100%;
+}
+
+.native-ad__label {
+	font-size: 0.7rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--color-text-muted);
+	margin: 0 0 0.4rem;
+}
+
+.native-ad__slot {
+	width: 100%;
+	min-height: 120px;
+}
+
 details {
 	display: block;
 	background: #fff;

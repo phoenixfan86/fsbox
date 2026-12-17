@@ -8,44 +8,10 @@ import { getAllGames, getSortedModsData } from "@/lib/mods";
 import { getCachedModsData } from "@/lib/modCached";
 import { stripMarkdown } from "@/lib/stripMarkDown";
 import OptimizedImage from "@/components/OptimizedImages";
+import AdBanner from "@/components/AdBanner";
 
 type GameParams = Promise<{ game: string }>;
 
-// export async function generateMetadata({
-//   params
-// }: {
-//   params: GameParams
-// }): Promise<Metadata> {
-//   const { game } = await params;
-//   const canonical = `https://fsbox.pp.ua/mods/${game}`;
-
-//   const gameTitle = game.charAt(0).toUpperCase() + game.slice(1);
-//   const title = `Найкращі моди на ${gameTitle} 2026 - Завантажити збірки та модифікації`;
-//   const description = `Шукаєте найкращі моди для ${gameTitle}? У нас зібрано безліч модифікацій: від крутої зброї та техніки до нових біомів. Завантажуйте безкоштовно та покращуйте свій геймплей!`;
-//   const keywords = `моди ${game}, ${game} mods, моди на зброю, моди на машини, шейдери, карти, інтерєри`;
-
-//   return {
-//     alternates: { canonical },
-//     title,
-//     description,
-//     keywords,
-//     openGraph: {
-//       title,
-//       description,
-//       images: [
-//         {
-//           url: "./img/preview.png",
-//           width: 1200,
-//           height: 630,
-//           alt: title,
-//         }
-//       ],
-//       url: canonical,
-//       type: "article",
-//       siteName: "FSBox",
-//     }
-//   };
-// }
 export async function generateMetadata({
   params,
 }: {
@@ -120,6 +86,7 @@ export default async function GameModsPage({ params }: { params: Promise<{ game:
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <AdBanner type="leaderboard" />
       <h1 className="text-3xl font-bold mb-6">
         {gameSeo[game]?.h1 ?? `Моди на ${gameName}`}
       </h1>

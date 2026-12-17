@@ -12,6 +12,7 @@ import { VideoSchema } from "@/components/Schema/VideoSchema";
 import { ModSchema } from "@/components/Schema/ModSchema";
 import OptimizedImage from "@/components/OptimizedImages";
 import AdBanner from '@/components/AdBanner';
+import NativeBanner from "@/components/NativeBanner";
 
 type SlugParams = Promise<{ slug: string[] }>;
 
@@ -248,6 +249,10 @@ export default async function ModPage({ params }: { params: SlugParams }) {
           </div>
         </div>
       )}
+      <NativeBanner
+        id="container-5d5ed0e719f3d891938eb38bee2ef224"
+        src="https://bauval.org/21/5d5ed0e719f3d891938eb38bee2ef224"
+      />
       <h4 className="shadow mb-3">Корисні посилання:</h4>
       <ul>
         <li>
