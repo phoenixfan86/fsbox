@@ -161,7 +161,7 @@ export default async function TagPage({ params }: { params: TagParams }) {
           </li>
         </ul>
       </nav>
-      <AdBanner type="leaderboard" />
+      {/* <AdBanner type="leaderboard" /> */}
       <h1 className="text-3xl font-bold mb-6 text-center">
         Моди для {game} в {currentDate}: завантажити безкоштовно
       </h1>

@@ -86,7 +86,7 @@ export default async function GameModsPage({ params }: { params: Promise<{ game:
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <AdBanner type="leaderboard" />
+      {/* <AdBanner type="leaderboard" /> */}
       <h1 className="text-3xl font-bold mb-6">
         {gameSeo[game]?.h1 ?? `Моди на ${gameName}`}
       </h1>

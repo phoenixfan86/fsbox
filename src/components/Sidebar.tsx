@@ -34,7 +34,6 @@ const Sidebar = ({ exclude }: Props) => {
       <div className="shadow">
         <h4>Моди для:</h4>
         <TopNav games={games} variant="logos" className="items-center flex-col py-5" />
-        {/*<Nav games={games} variant="logos" position="sidebar" className="" />*/}
       </div>
       <div className="shadow">
         <AdBanner type="skyscraper" />
