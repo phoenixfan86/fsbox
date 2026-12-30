@@ -115,6 +115,11 @@ export default function RootLayout({
 
           gtag('config', 'G-NP9SJ9M1Y9');`}
         </Script>
+        {/* ADS */}
+        <Script
+          data-cfasync="false"
+          src="https://bauval.org/14/67740872443f8bcd5374655f6587994d">
+        </Script>
       </body>
     </html>
   );
